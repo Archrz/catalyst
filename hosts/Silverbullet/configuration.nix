@@ -31,6 +31,7 @@
     ../../common/packages.nix
     ../../common/pentest.nix
     ../../common/steam.nix
+    ../../common/sunshine.nix
     ../../common/libvirt.nix
   ];
 
