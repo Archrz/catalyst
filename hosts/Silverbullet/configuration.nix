@@ -40,7 +40,14 @@
 
   networking = {
     hostName = "Silverbullet";
-    networkmanager.enable = true;
+    networkmanager = {
+      enable = true;
+      settings."connection-10g" = {
+        match-device = "interface-name:enp5s0";
+        "ipv4.route-metric" = 50;
+        "ipv6.route-metric" = 50;
+      };
+    };
     firewall = {
       enable = true;
       checkReversePath = "loose";
@@ -50,6 +57,11 @@
       ];
       allowedUDPPorts = [ 53317 ];
     };
+  };
+
+  boot.kernel.sysctl = {
+    "net.ipv4.conf.all.arp_ignore" = 1;
+    "net.ipv4.conf.all.arp_announce" = 2;
   };
 
   powerManagement.cpuFreqGovernor = "performance";

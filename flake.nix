@@ -71,11 +71,16 @@
       inherit (nixpkgs) lib;
       system = "x86_64-linux";
 
+      unstable = import inputs.nixpkgs-unstable {
+        inherit system;
+        config.allowUnfree = true;
+      };
+
       # Overlays
       overlays = [
         inputs.helium.overlays.default
         (final: prev: {
-          tailscale = inputs.nixpkgs-unstable.legacyPackages.${system}.tailscale;
+          inherit (unstable) tailscale claude-code vesktop;
         })
       ];
 
