@@ -1,4 +1,4 @@
-{ variables, ... }:
+{ config, variables, ... }:
 {
   nix.settings = {
     experimental-features = [
@@ -7,6 +7,10 @@
     ];
     auto-optimise-store = true;
   };
+
+  system.activationScripts.diff = ''
+    ${config.nix.package}/bin/nix store diff-closures /run/current-system "$systemConfig"
+  '';
 
   time.timeZone = variables.timeZone;
   console.keyMap = variables.consoleKeyMap;
