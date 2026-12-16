@@ -111,7 +111,7 @@
               home-manager = {
                 useUserPackages = true;
                 useGlobalPkgs = true;
-                backupFileExtension = null;
+                backupFileExtension = "bak";
                 extraSpecialArgs = {
                   inherit
                     inputs

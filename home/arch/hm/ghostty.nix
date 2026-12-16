@@ -5,6 +5,8 @@
     settings = {
       theme = "Catppuccin Mocha";
       window-theme = "dark";
+      window-width = 90;
+      window-height = 30;
       window-padding-x = 0;
       window-padding-y = 0;
       background-opacity = 0.98;
