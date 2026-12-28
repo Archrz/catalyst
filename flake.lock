@@ -17,11 +17,11 @@
     },
     "catalyst-shell": {
       "locked": {
-        "lastModified": 1798481810,
-        "narHash": "sha256-n/NXluuMD2mAydNLK2gW2jNHbwr4mzf+Ru55YDptMTA=",
+        "lastModified": 1798481978,
+        "narHash": "sha256-a7bzodc76298+e4hZcOwyY4tCZpOuouHp34BpLpgII4=",
         "owner": "Archrz",
         "repo": "catalyst-shell",
-        "rev": "c940afe0a9bf0d5e3af2618b89c177740740996d",
+        "rev": "50c89b3e85199ff33cfbf0f4920eb47cb0eb8445",
         "type": "github"
       },
       "original": {
