@@ -26,7 +26,13 @@ in
           "zen.theme.content-element-separation" = 0;
         };
         keyboardShortcuts =
-          lib.genList (n: altTab (n + 1)) 8;
+          lib.genList (n: altTab (n + 1)) 8
+          ++ [
+            {
+              id = "key_enterFullScreen";
+              disabled = true;
+            }
+          ];
       };
     };
 
